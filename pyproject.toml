@@ -3,7 +3,7 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "spotlight-tuner"
+name = "command-space"
 version = "0.1.0"
 description = "A small GUI to choose which apps can add results to macOS Spotlight."
 readme = "README.md"
@@ -17,7 +17,7 @@ classifiers = [
 ]
 
 [project.scripts]
-spotlight-tuner = "spotlight_tuner.__main__:main"
+command-space = "command_space.__main__:main"
 
 [tool.setuptools]
-packages = ["spotlight_tuner"]
+packages = ["command_space"]

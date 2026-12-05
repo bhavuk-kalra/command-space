@@ -84,7 +84,7 @@ class GroupView:
 class App:
     def __init__(self, root: tk.Tk):
         self.root = root
-        root.title("Spotlight Tuner" + ("  [TEST MODE]" if core.TEST_MODE else ""))
+        root.title("Command Space" + ("  [TEST MODE]" if core.TEST_MODE else ""))
         root.geometry("780x760")
         root.minsize(620, 480)
 
@@ -115,7 +115,7 @@ class App:
 
         head = ttk.Frame(outer)
         head.grid(row=0, column=0, sticky="ew")
-        ttk.Label(head, text="Spotlight Tuner", font=("", 22, "bold")).pack(anchor="w")
+        ttk.Label(head, text="Command Space", font=("", 22, "bold")).pack(anchor="w")
         ttk.Label(
             head,
             text="Choose which apps can add results to Spotlight. Fewer sources means faster, cleaner results.",
@@ -249,7 +249,7 @@ class App:
         path = filedialog.askopenfilename(
             title="Choose a backup",
             initialdir=str(core.BACKUP_DIR),
-            filetypes=[("Spotlight Tuner backup", "corespotlightui-*.plist")],
+            filetypes=[("Command Space backup", "corespotlightui-*.plist")],
         )
         if not path:
             return

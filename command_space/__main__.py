@@ -1,8 +1,8 @@
-"""Entry point: `python -m spotlight_tuner` opens the window.
+"""Entry point: `python -m command_space` opens the window.
 
 Command line use:
-  python -m spotlight_tuner --list
-  python -m spotlight_tuner --preset "Apps & files only"
+  python -m command_space --list
+  python -m command_space --preset "Apps & files only"
 """
 
 from __future__ import annotations
@@ -14,14 +14,14 @@ from . import __version__, core
 
 
 def main(argv=None) -> int:
-    p = argparse.ArgumentParser(prog="spotlight-tuner", description="Choose what macOS Spotlight searches.")
+    p = argparse.ArgumentParser(prog="command-space", description="Choose what macOS Spotlight searches.")
     p.add_argument("--list", action="store_true", help="print every source and whether it is on")
     p.add_argument("--preset", choices=list(core.PRESETS), help="apply a preset without opening the window")
     p.add_argument("--version", action="version", version=__version__)
     args = p.parse_args(argv)
 
     if sys.platform != "darwin":
-        print("Spotlight Tuner only runs on macOS.", file=sys.stderr)
+        print("Command Space only runs on macOS.", file=sys.stderr)
         return 1
 
     if args.list:

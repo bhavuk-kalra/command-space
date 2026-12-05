@@ -21,10 +21,10 @@ from pathlib import Path
 from typing import Dict, Iterable, List, Optional
 
 # Override for testing: point the tool at a throwaway domain.
-TEST_MODE = "SPOTLIGHT_TUNER_DOMAIN" in os.environ
-DOMAIN = os.environ.get("SPOTLIGHT_TUNER_DOMAIN", "com.apple.corespotlightui")
+TEST_MODE = "COMMAND_SPACE_DOMAIN" in os.environ
+DOMAIN = os.environ.get("COMMAND_SPACE_DOMAIN", "com.apple.corespotlightui")
 SPOTLIGHT_DOMAIN = os.environ.get(
-    "SPOTLIGHT_TUNER_SPOTLIGHT_DOMAIN",
+    "COMMAND_SPACE_SPOTLIGHT_DOMAIN",
     DOMAIN + ".spotlight" if TEST_MODE else "com.apple.Spotlight",
 )
 APPS_KEY = "CSReceiverBundleIdentifierState"
@@ -32,8 +32,8 @@ CLIPBOARD_KEY = "PasteboardHistoryEnabled"
 
 BACKUP_DIR = Path(
     os.environ.get(
-        "SPOTLIGHT_TUNER_BACKUP_DIR",
-        Path.home() / "Library" / "Application Support" / "SpotlightTuner" / "backups",
+        "COMMAND_SPACE_BACKUP_DIR",
+        Path.home() / "Library" / "Application Support" / "CommandSpace" / "backups",
     )
 )
 
