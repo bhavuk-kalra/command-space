@@ -20,7 +20,7 @@ Spotlight Tuner is a small window where you choose which apps can add results. T
 ## Run
 
 ```bash
-git clone https://github.com/<you>/spotlight-tuner.git
+git clone https://github.com/bhavuk-kalra/spotlight-tuner.git
 cd spotlight-tuner
 python3 -m spotlight_tuner
 ```
